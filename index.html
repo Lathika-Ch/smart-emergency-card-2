@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Smart Emergency Card</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <!-- Patient Photo -->
+        <img src="patient.png" class="profile-pic" id="profile-image">
+        <input type="file" id="image-upload" onchange="changeProfilePhoto()">
+
+        <!-- Heading -->
+        <h1>🚨 Emergency Medical Access</h1>
+
+        <p class="warning">
+            For emergency medical use only
+        </p>
+
+        <!-- Patient Information -->
+        <div class="info">
+
+            <p class="section-title">Basic Information</p>
+
+            <p>
+                <strong>Name:</strong>
+                <span id="name-text">Krishna</span>
+            </p>
+
+            <p>
+                <strong>Age:</strong>
+                <span id="age-text">19</span>
+            </p>
+
+            <p>
+                <strong>Blood Group:</strong>
+                <span id="blood-text">O+</span>
+            </p>
+
+            <p class="section-title">Emergency Information</p>
+
+            <p class="safe-status">
+
+                <strong>Allergies:</strong>
+                <span id="allergy-text">None</span>
+
+            </p>
+
+            <p class="warning-status">
+
+                <strong>Medical Condition:</strong>
+                <span id="condition-text">Asthma</span>
+
+            </p>
+
+            <!-- Critical Alert Box -->
+            <p class="critical-status">
+
+                <strong>Critical Allergy:</strong> Penicillin
+
+            </p>
+
+            <p>
+                <strong>Emergency Contact:</strong>
+                <span id="contact-text">9876543210</span>
+            </p>
+
+        </div>
+
+        <!-- Call Button -->
+        <a href="tel:9876543210">
+
+            <button>
+                📞 Call Emergency Contact
+            </button>
+
+        </a>
+
+        <!-- Edit Profile Button -->
+        <button onclick="editProfile()">
+
+            Edit Profile
+
+        </button>
+
+        <!-- Authorized Access -->
+        <button onclick="showProtectedSection()">
+
+            Authorized Medical Access
+
+        </button>
+
+        <!-- Hidden Section -->
+        <div id="protected-section" class="hidden">
+
+            <input type="password" id="pin" placeholder="Authorized Access Code">
+
+            <button onclick="checkPin()">
+
+                Access Sensitive Records
+
+            </button>
+
+        </div>
+
+        <!-- Future Scope -->
+        <div class="future-scope">
+
+            <p class="section-title">Future Scope</p>
+
+            <ul>
+
+                <li>AI-based health risk prediction</li>
+
+                <li>Hospital database integration</li>
+
+                <li>GPS ambulance alert system</li>
+
+                <li>Regional language support</li>
+
+            </ul>
+
+        </div>
+
+        <!-- Potential Applications -->
+        <div class="ecosystem">
+
+            <p class="section-title">Potential Applications</p>
+
+            <ul>
+
+                <li>🏥 Hospitals</li>
+
+                <li>🏫 Schools</li>
+
+                <li>🚑 Ambulance Services</li>
+
+                <li>👵 Elderly Care Centers</li>
+
+                <li>🚌 Public Transport Systems</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
